@@ -57,10 +57,10 @@ This is the single most important decision for hire quality. Pick exactly one pa
 - **Generic fallback** — no template is close. Use the baseline role guide to construct a new `AGENTS.md` from scratch, filling in each recommended section for the specific role.
 
 Template index (software + board game domains) and when-to-use guidance:
-`skills/tiramisu-create-agent/references/agent-instruction-templates.md`
+`references/agent-instruction-templates.md`
 
 Generic fallback for no-template hires:
-`skills/tiramisu-create-agent/references/baseline-role-guide.md`
+`references/baseline-role-guide.md`
 
 State which path you took in your hire-request comment so the board can see the reasoning.
 
@@ -91,7 +91,7 @@ curl -sS "$PAPERCLIP_API_URL/llms/agent-icons.txt" \
 ### 7. Review the draft against the quality checklist
 
 Before submitting, walk the draft-review checklist end-to-end and fix any item that does not pass:
-`skills/tiramisu-create-agent/references/draft-review-checklist.md`
+`references/draft-review-checklist.md`
 
 ### 8. Submit hire request
 
@@ -156,10 +156,10 @@ For each linked issue, either:
 
 ## References
 
-- Template index and how to apply a template: `skills/tiramisu-create-agent/references/agent-instruction-templates.md`
-- Software role templates: `skills/tiramisu-create-agent/references/agents/software/`
-- Board game role templates: `skills/tiramisu-create-agent/references/agents/boardgame/`
-- Playtester archetypes: `skills/tiramisu-create-agent/references/agents/boardgame/playtester-archetypes/`
-- Generic baseline role guide (no-template fallback): `skills/tiramisu-create-agent/references/baseline-role-guide.md`
-- Pre-submit draft-review checklist: `skills/tiramisu-create-agent/references/draft-review-checklist.md`
-- Endpoint payload shapes and full examples: `skills/tiramisu-create-agent/references/api-reference.md`
+- Template index and how to apply a template: `references/agent-instruction-templates.md`
+- Software role templates: `references/agents/software/`
+- Board game role templates: `references/agents/boardgame/`
+- Playtester archetypes: `references/agents/boardgame/playtester-archetypes/`
+- Generic baseline role guide (no-template fallback): `references/baseline-role-guide.md`
+- Pre-submit draft-review checklist: `references/draft-review-checklist.md`
+- Endpoint payload shapes and full examples: `references/api-reference.md`
